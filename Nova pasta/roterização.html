@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Loja virtual moderna e profissional. Compre produtos de qualidade com segurança." />
+  <title>Roterização | Solubio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <div class="container header-container">
+      <div class="logo">Roteri<span>Zação</span></div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Início</a></li>
+          <li><a href="#produtos">Serviços</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Sua grade de rotas, com cada vez mais tecnologia</h1>
+      <p>Endereços, Frotas e roterização.</p>
+      <a href="#produtos" class="btn btn-primary">Ver Opções</a>
+    </div>
+  </section>
+  <!-- Produtos -->
+  <section id="produtos" class="produtos">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="produtos-grid">
+        <div class="card">
+          <img src="mapa-rota.png" alt="Produto 1">
+          <h3>Localizações</h3>
+          <p>Todas as Localizações dos Clientes de A-Z.</p>
+          <span class="preco"></span>
+          <button class="btn btn-secondary" onclick="irParaPagina()"> Clique aqui</button>
+          <script>     
+ function irParaPagina() {
+      window.location.href = "location.html";
+    }
+  </script>
+        </div>
+        <div class="card">
+          <img src="Captura de tela 2025-10-30 154212.png" alt="Produto 2">
+          <h3>Nossa frota</h3>
+          <p>Todos os Nossos Veículos.</p>
+          <span class="preco"></span>
+          <button class="btn btn-secondary" onclick="irParaPagina2()">Clique aqui</button>
+          <scrIpt>
+           function irParaPagina2() {
+window.location.href = "frotass.html"
+           }
+          </script>
+        </div>
+        <div class="card">
+          <img src="rota.png" alt="Produto 3">
+          <h3>Roterização</h3>
+          <p>Planeje sua Grade Aqui.</p>
+          <span class="preco"></span>
+          <button class="btn btn-secondary" onclick="irParaPagina3()">Clique aqui</button>
+          <script>
+          function irParaPagina3() {
+          window.location.href = "grade-de-rota.html"
+          }
+          </script>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Rodapé -->
+  <footer>
+    <div class="container footer-container">
+      <p>&copy; 2025 Roterização — Criado por Anthony.</p>
+      <div class="social">
+        <a href="https://api.whatsapp.com/send?phone=5564996235260" target="_blank">
+            Whatsapp Eder
+        </a> |
+        <a href="https://api.whatsapp.com/send?phone=5564999779584&text=Ol%C3%A1+Anthony!+Poderia+me+ajudar?" target="_blank">
+             Whatsapp Anthony
+    </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

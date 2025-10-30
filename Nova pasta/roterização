@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roteirizador de Entregas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🚚 Roteirizador</div>
+        <nav>
+            <a href="#" id="home-tab" class="active">Mapa</a>
+            <a href="#" id="clientes-tab">Clientes</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Aba Mapa -->
+        <section id="home-section" class="tab-content active">
+            <div class="map-container">
+                <div class="search-bar">
+                    <input type="text" id="endereco" placeholder="Digite o endereço do cliente...">
+                    <button id="add-btn">Adicionar</button>
+                </div>
+                <div class="map-placeholder">
+                    <p>🗺️ Aqui será exibido o mapa (API pode ser integrada futuramente)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aba Clientes -->
+        <section id="clientes-section" class="tab-content">
+            <h2>Localizações dos Clientes</h2>
+            <ul id="lista-clientes"></ul>
+            <button id="limpar-btn" class="danger">Limpar Tudo</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Roteirizador de Entregas | Desenvolvido por Sua Empresa</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

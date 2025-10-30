@@ -1,0 +1,236 @@
+/* ======= RESET ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-image: url('ChatGPT\ Image\ Oct\ 30\,\ 2025\,\ 04_01_32\ PM.png');
+  background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+
+background-attachment: fixed;
+
+
+
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ======= HEADER ======= */
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #f7dcdc;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+
+.logo {
+  font-size: 2.0rem;
+  font-weight: 700;
+  color: #ec840c;
+}
+
+.logo span {
+  color: #2d7a1d;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4b970d;
+}
+
+/* ======= BOTÕES ======= */
+
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.btn-primary {
+  background: #e77912;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #000000;
+}
+
+.btn-secondary {
+  background: #049c11;
+  color: #ffffff;
+  border: 1px solid #1bb307;
+}
+
+.btn-secondary:hover {
+  background: #005700;
+  color: #fff;
+}
+
+/* ======= HERO ======= */
+.hero {
+  background: linear-gradient(to right, #029121, #00ce22);
+  color: #fff;
+  text-align: center;
+  padding: 6rem 1rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+/* ======= PRODUTOS ======= */
+.produtos {
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.produtos h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #ff6f0f;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 1rem;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card h3 {
+  margin: 1rem 0 0.5rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.preco {
+  display: block;
+  font-weight: 700;
+  color: #0077ff;
+  margin: 0.5rem 0 1rem;
+}
+
+/* ======= DEPOIMENTOS ======= */
+.depoimentos {
+  background: #f9f9f9;
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.depoimentos h2 {
+  color: #0077ff;
+  margin-bottom: 2rem;
+}
+
+.depoimentos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+}
+
+.depoimento {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.depoimento p {
+  font-style: italic;
+  margin-bottom: 1rem;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  background: #222;
+  color: #fff;
+  padding: 2rem 0;
+  text-align: center;
+}
+
+.footer-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.social a {
+  color: #38c71b;
+  text-decoration: none;
+  margin: 0 0.5rem;
+}
+
+.social a:hover {
+  text-decoration: underline;
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+}
